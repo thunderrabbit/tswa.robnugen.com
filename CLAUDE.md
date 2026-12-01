@@ -373,4 +373,12 @@ trial result: `docs/superpowers/specs/2026-11-12-infection-mutation-testing-desi
   one-line log entry without the stack trace (a trace carries arguments). `$config->display_errors
   = true` calls `show()` and puts everything back on screen. Never set that on a site strangers
   can reach, and never `ini_set('display_errors', ...)` anywhere else.
+- **Security headers.** `Security\Headers::send()` runs right after `ErrorOutput::hide()` in `prepend.php`
+  and `/login/register.php`, before any output, so error pages carry them too. `all()` lists them:
+  `X-Content-Type-Options: nosniff`, `Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'`,
+  `X-Frame-Options: DENY` (older browsers), `Referrer-Policy: same-origin` and
+  `Strict-Transport-Security: max-age=31536000`. There is no `script-src`: templates carry inline
+  scripts, and a policy that allowed those would promise more than it delivers. HSTS has no
+  `includeSubDomains`: a site must not decide that for hosts it does not run. A new entry point that
+  skips `prepend.php` must call `send()` itself.
 - Template system supports debug context via `?debug=1` parameter
