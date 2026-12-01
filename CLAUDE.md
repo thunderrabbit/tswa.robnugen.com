@@ -399,6 +399,17 @@ trial result: `docs/superpowers/specs/2026-11-12-infection-mutation-testing-desi
 - `composer.json` allows the `infection/extension-installer` plugin; it is what
   registers the Codeception adapter.
 
+## PHP floor
+
+- `Version\Php::requireFloor()` runs first in `prepend.php`, straight after the autoloader, and
+  in `/login/register.php`, which runs without it. Below PHP 8.6 (`FLOOR_ID = 80600`) it logs
+  the running version, answers 503 with a line naming only the floor, and exits. PHP 8.6 made
+  sessions strict, HttpOnly and SameSite=Lax by default, and the template was reviewed
+  against that. A new entry point that skips `prepend.php` must call it itself.
+- The floor is a runtime rule. `composer.json`, `phpstan.neon` and the commit hook stay on
+  PHP 8.5, the PHP the gates run on, until a runner image exists for the newest PHP. They may
+  trail the floor; change them together then. Use no 8.6-only syntax meanwhile.
+
 ## Error Handling and Debugging
 
 - `prepend.php` calls `DBExistaroo::checkaroo()`, which returns an array of errors
