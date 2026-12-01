@@ -9,8 +9,8 @@ namespace Security;
  * to see them.
  *
  * hide() is the first thing both entry points do after the autoloader, before
- * Config.php is read, so nothing is ever on screen by accident. show() undoes
- * it for a site whose Config sets $display_errors = true.
+ * the config is read, so nothing is ever on screen by accident. show() undoes
+ * it for a site whose site_config.php sets 'display_errors' => true.
  *
  * Hidden, an uncaught exception is logged as one line (class, message, file
  * and line) and the visitor gets PAGE. The stack trace is left out of the log
@@ -36,16 +36,6 @@ final class ErrorOutput
         ini_set('display_startup_errors', '1');
         // Back to PHP's own handler, which prints the exception.
         set_exception_handler(null);
-    }
-
-    /**
-     * Whether a site's Config asks to see errors: true only when it declares
-     * $display_errors and sets it to exactly true. An older Config.php that
-     * does not declare the property keeps them hidden.
-     */
-    public static function asked(object $config): bool
-    {
-        return (get_object_vars($config)['display_errors'] ?? false) === true;
     }
 
     public static function handle(\Throwable $e): void
