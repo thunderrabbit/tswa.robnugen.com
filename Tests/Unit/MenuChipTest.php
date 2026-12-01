@@ -18,8 +18,7 @@ class MenuChipTest extends Unit
 
     private function menu(string $username, bool $is_admin, int $admin_count): string
     {
-        $config = new \Config\Config();
-        $config->app_path = dirname(__DIR__, 2);  // project root: real templates/
+        $config = \Tests\Unit\TestSettings::at(dirname(__DIR__, 2));
         // $_SESSION is just an array until session_start(), so this stays session-free.
         $_SESSION = ['csrf_token' => 'menu-token'];
         $layout = new \View\Template(

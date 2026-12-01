@@ -20,7 +20,7 @@ class Template
      *        drawn inside the menu's Admin link. prepend.php works it out; 0 for everyone else.
      */
     public function __construct(
-        \Config\Config $config,
+        \Config\Settings $config,
         private readonly \Security\CSRFProtectaroo $csrf,
         private readonly int $admin_count,
     ) {

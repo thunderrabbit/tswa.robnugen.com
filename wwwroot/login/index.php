@@ -10,7 +10,7 @@ include_once $matches[1] . '/prepend.php';
 /**
  * Set up by prepend.php.
  *
- * @var \Config\Config $config
+ * @var \Config\Settings $config
  * @var int $admin_count
  * @var \Security\CSRFProtectaroo $csrfProtect
  * @var \Auth\IsLoggedIn $is_logged_in
