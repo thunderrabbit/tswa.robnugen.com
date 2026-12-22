@@ -2,7 +2,7 @@
     <p class="TswaEyebrow">TSWA · Two Skies Weather App</p>
     <h1>Privacy Policy</h1>
     <p class="TswaMuted">For the TSWA Android app (com.robnugen.tswa)
-       and this website. Effective 22 November 2026.</p>
+       and this website. Effective 23 December 2026.</p>
 
     <div class="TswaPanel">
         <h2>The short version</h2>
@@ -25,14 +25,18 @@
     <p>Location is optional. If you use the current-location feature and grant
        permission, Android gives the app your approximate (coarse) location, and the
        app uses those coordinates only to request your local forecast from
-       Open-Meteo. The app does not record, store, or send your location anywhere
-       else. If you deny the permission, everything else still works — pick a place
+       Open-Meteo. It keeps them on your phone with that forecast, and in your
+       saved places if you choose to save the place. It does not send them
+       anywhere else, apart from the Android backup described below. If you deny the permission, everything else still works — pick a place
        by search instead.</p>
 
-    <h2>What stays on your phone</h2>
-    <p>Your chosen temperature scale, the last place you viewed, and which page you
-       left open are stored locally on your device, so the app reopens the way you
-       left it. Uninstalling the app removes this. The developer never sees it.</p>
+    <h2>What the app keeps on your phone</h2>
+    <p>Your saved places, the temperature scales you chose, the last forecast
+       and the place it was for, and which page you left open are stored on
+       your phone, so the app reopens the way you left it. If you have Android
+       backup switched on, Google may keep a copy of this in your own Google
+       account, so your places can follow you to a new phone. Uninstalling the
+       app removes it from the phone. The developer never sees any of it.</p>
 
     <h2>This website</h2>
     <p>The converter demo on this site's home page can use your location the
