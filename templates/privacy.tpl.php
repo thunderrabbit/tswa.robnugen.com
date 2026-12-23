@@ -6,9 +6,11 @@
 
     <div class="TswaPanel">
         <h2>The short version</h2>
-        <p><strong>TSWA collects nothing.</strong> There is no account, no advertising,
-           no analytics, and no TSWA server receiving your data. The app talks to
-           Open-Meteo to fetch weather, and that is the whole story. The details below
+        <p><strong>The developer collects nothing.</strong> There is no account, no
+           advertising, no analytics, and no TSWA server receiving your data. To fetch
+           weather, the app sends the place you chose (its coordinates, or the name
+           you searched for) to Open-Meteo, a third-party weather service, which keeps
+           its logs for up to 90 days. That is the whole story. The details below
            exist because app stores like details.</p>
     </div>
 
@@ -50,21 +52,29 @@
        (local storage) so the demo starts there next time. This website's
        server receives and stores none of it.</p>
 
-    <h2>What we collect</h2>
-    <p>Nothing. No personal information is collected, stored, sold, or shared by the
-       developer. The app contains no third-party software development kits, no
-       trackers, and no advertising libraries.</p>
+    <h2>What is collected, and by whom</h2>
+    <p>The developer collects, stores, and sells nothing. Apart from your own
+       Android backup, the only data that leaves your phone is what the app
+       sends to Open-Meteo, described above: your approximate location if you
+       use it, and the place names you search for. The app sends them only so
+       Open-Meteo can answer the request; neither the app nor the developer
+       uses them for advertising or profiling. The app contains no third-party
+       software development kits, no trackers, and no advertising
+       libraries.</p>
 
     <h2>Children</h2>
-    <p>TSWA is a general-audience weather app. It collects no data from anyone,
-       including children.</p>
+    <p>The TSWA app is meant for adults (18 and over) and is not directed at
+       children. The developer collects no data from anyone, including
+       children.</p>
 
     <h2>Changes</h2>
     <p>If a future version of TSWA ever changes any of this, this page will be
        updated first, with a new effective date, before that version ships.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy or the app: open an issue at
+    <p>Questions about this policy or the app: email
+       <a href="mailto:tswa.app@robnugen.com">tswa.app@robnugen.com</a>, or open
+       an issue at
        <a href="https://github.com/thunderrabbit/TSWA/issues">github.com/thunderrabbit/TSWA/issues</a>.
        Developer: Rob Nugen, Australia.</p>
 
