@@ -18,7 +18,9 @@
        search for a place by name, the text you type goes to Open-Meteo's geocoding
        API so it can find the place. Open-Meteo is a free, open weather service;
        their handling of requests is covered by
-       <a href="https://open-meteo.com/en/terms">Open-Meteo's terms</a>.</p>
+       <a href="https://open-meteo.com/en/terms">Open-Meteo's terms</a>.
+       Open-Meteo keeps request logs, including those coordinates and search
+       text, for up to 90 days and then deletes them.</p>
     <p>Nothing is sent to the developer. TSWA has no backend server of its own.</p>
 
     <h2>Location</h2>
